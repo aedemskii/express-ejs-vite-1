@@ -1,0 +1,20 @@
+{
+	"name": "express-ejs-react-hybrid",
+	"version": "1.0.0",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"dev": "yarn workspace client dev & yarn start:server",
+		"build": "yarn workspace client build",
+		"start:server": "node ./server/server.js",
+		"start": "yarn build && yarn start:server"
+	},
+	"workspaces": ["client"],
+	"dependencies": {
+		"express": "^4.19.0",
+		"ejs": "^3.1.9"
+	},
+	"devDependencies": {
+		"concurrently": "^8.2.0"
+	}
+  }

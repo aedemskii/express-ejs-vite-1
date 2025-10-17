@@ -1,0 +1,10 @@
+
+.header {
+  background: #222;
+  color: white;
+  padding: 10px;
+}
+
+.header button {
+  margin-right: 10px;
+}
